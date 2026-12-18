@@ -1,0 +1,14 @@
+# compilation
+build/
+*.o
+*.out
+banque
+
+# fichiers generes par le programme
+*.csv
+
+# editeurs / systeme
+.vscode/
+.idea/
+*.swp
+.DS_Store
