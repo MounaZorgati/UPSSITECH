@@ -1,6 +1,6 @@
 # Gestion de comptes bancaires
 
-Système de gestion de comptes bancaires en C (Linux), réalisé en binôme par **Mouna Zorgati** et **Hamza** dans le cadre du projet de programmation de 2e année CPI à UPSSITECH (2026-2027).
+Système de gestion de comptes bancaires en C (Linux), réalisé en binôme par **Mouna Zorgati** et **Hamza MOUSSAOUI--PEREZ** dans le cadre du projet de programmation de 2e année CPI à UPSSITECH (2026-2027).
 
 Le programme gère les clients d'une banque et leurs comptes (compte courant, Livret A, PEL), avec un espace administrateur et un espace client. Les données sont chargées depuis un fichier JSON au lancement et sauvegardées à la fermeture.
 
